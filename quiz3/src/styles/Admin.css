@@ -1,0 +1,178 @@
+/* 🟢 PALETA DE COLORES OFICIAL GOAT */
+:root {
+    --negro-fondo: #01090d;
+    --verde-principal: #57c785;
+    --verde-secundario: #84ce76;
+    --amarillo-goat: #eddd53;
+    --blanco-texto: #ffffff;
+}
+
+.admin-container {
+    padding: 60px 20px;
+    /* 🔴 CAMBIO: Fondo transparente para ver el espacio */
+    background: transparent; 
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 🟢 CAJA DE CONTENIDO - EFECTO CRISTAL OSCURO */
+.admin-content-box {
+    /* 🔴 CAMBIO: Bajamos la opacidad y agregamos desenfoque para que se vea el fondo pero sea legible */
+    background: rgba(1, 9, 13, 0.85); 
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--verde-principal);
+    border-radius: 20px;
+    padding: 40px;
+    width: 95%;
+    max-width: 1100px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.9);
+}
+
+/* 🟢 TITULOS EN VERDE NEÓN */
+.titulo-seccion-verde {
+    color: var(--verde-principal);
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 15px rgba(87, 199, 133, 0.4);
+}
+
+.subtitulo-verde {
+    color: var(--verde-principal);
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* 🟢 INPUTS CON CONTRASTE */
+.input-pro {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(87, 199, 133, 0.5);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    color: var(--blanco-texto); 
+    font-size: 1rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.input-pro:focus {
+    outline: none;
+    border-color: var(--amarillo-goat);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* 🟢 TABLAS - MÁXIMA LECTURA */
+.tabla-pro {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: transparent;
+}
+
+.tabla-pro th {
+    background: var(--verde-principal);
+    color: var(--negro-fondo);
+    padding: 18px;
+    text-align: left;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.tabla-pro td {
+    padding: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--blanco-texto);
+    font-weight: 500;
+}
+
+.tabla-pro tr:hover {
+    background: rgba(87, 199, 133, 0.05);
+}
+
+/* 🟢 BOTONES */
+.btn-confirmar-admin {
+    background: var(--amarillo-goat);
+    color: var(--negro-fondo);
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-confirmar-admin:hover {
+    background: var(--blanco-texto);
+    transform: translateY(-3px);
+}
+
+.btn-borrar {
+    background: transparent;
+    border: 1px solid #ff4d4d;
+    color: #ff4d4d;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-borrar:hover {
+    background: #ff4d4d;
+    color: white;
+}
+
+/* 🟢 DIVISOR DE SECCIONES */
+.divisor-pro {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--verde-principal), transparent);
+    margin: 50px 0;
+}
+
+/* 🟢 TABS (BOTONES SUPERIORES) */
+.admin-tabs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 10px;
+}
+
+.btn-tab {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 10px 20px;
+    border-radius: 10px 10px 0 0;
+    cursor: pointer;
+}
+
+.btn-tab-activo {
+    background: var(--verde-principal);
+    color: var(--negro-fondo);
+    font-weight: 800;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px 10px 0 0;
+    cursor: pointer;
+}
+
+.badge-estado {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.badge-estado.pendiente { background: #eddd53; color: #000; }
+.badge-estado.enviado { background: #57c785; color: #000; }
+.badge-estado.entregado { background: #ffffff; color: #000; }

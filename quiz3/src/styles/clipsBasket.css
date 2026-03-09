@@ -1,0 +1,158 @@
+/* 🟢 variables_estilo_goat */
+:root {
+    --negro-profundo: #01090d;
+    --verde-goat: #57c785;
+    --verde-neon: #75cc7b;
+    --amarillo-goat: #eddd53;
+    --blanco-goat: #ffffff;
+    --glass-fondo: rgba(255, 255, 255, 0.03);
+    --glass-borde: rgba(87, 199, 133, 0.2);
+}
+
+/* 🟢 Reset y Fondo - AHORA TRANSPARENTE */
+.clips-page {
+    padding: 100px 20px;
+    min-height: 100vh;
+    /* Quitamos el background-color sólido para ver las estrellas */
+    background: transparent; 
+    color: var(--blanco-goat);
+}
+
+/* 🟢 Encabezado Impactante */
+.clips-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.clips-header h1 {
+    font-size: clamp(2.5rem, 8vw, 4rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    background: linear-gradient(to right, var(--blanco-goat), var(--verde-goat));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+}
+
+.clips-header p {
+    font-size: 1rem;
+    color: var(--verde-neon);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+/* 🟢 Grid de Alto Rendimiento */
+.clips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* 🟢 Tarjeta Estilo Premium */
+.clip-card {
+    /* Mantenemos tu glassmorphism original */
+    background: var(--glass-fondo);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid var(--glass-borde);
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+}
+
+.clip-card:hover {
+    transform: scale(1.03);
+    border-color: var(--verde-goat);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(87, 199, 133, 0.1);
+}
+
+/* 🟢 Miniatura con Overlay */
+.clip-thumbnail {
+    position: relative;
+    aspect-ratio: 9/16;
+    background: #000;
+}
+
+.clip-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.clip-card:hover .clip-thumbnail img {
+    opacity: 1;
+}
+
+/* 🟢 Badge Flotante */
+.clip-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--amarillo-goat);
+    color: var(--negro-profundo);
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 0.7rem;
+    font-weight: 900;
+    z-index: 10;
+}
+
+/* 🟢 Contenedor de Video */
+.contenedor-video-incrustado {
+    position: relative;
+    aspect-ratio: 9/16;
+    width: 100%;
+    background: #000;
+}
+
+.contenedor-video-incrustado iframe {
+    position: absolute;
+    width: 130%; 
+    height: 115%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: none;
+}
+
+/* 🟢 Info del Clip */
+.clip-info {
+    padding: 20px;
+    /* Usamos un negro con transparencia para no tapar el fondo del todo */
+    background: linear-gradient(to top, rgba(1, 9, 13, 0.8), transparent);
+}
+
+.clip-info h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--blanco-goat);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+/* 🟢 Botón de Acción */
+.btn-ver-clip {
+    margin-top: 10px;
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--verde-goat);
+    color: var(--verde-goat);
+    padding: 8px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-ver-clip:hover {
+    background: var(--verde-goat);
+    color: var(--negro-profundo);
+}

@@ -1,0 +1,111 @@
+/* 🟢 CONTENEDOR PRINCIPAL */
+.contenedor-tabla-carrito {
+    margin-top: 2rem;
+    width: 100%;
+    overflow-x: auto; /* Para que en el cel no se rompa */
+    /* 🔴 CAMBIO: Aseguramos que el contenedor sea transparente */
+    background: transparent; 
+}
+
+/* 🟢 TABLA ESTILO GOAT */
+.tabla-pro {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Espaciado entre filas para que respiren */
+    background: transparent;
+}
+
+.tabla-pro th {
+    background: var(--verde-principal);
+    color: var(--negro-fondo);
+    padding: 15px;
+    text-align: left;
+    text-transform: uppercase;
+    font-weight: 900;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.tabla-pro td {
+    /* Mantenemos tu transparencia leve para que se note la fila */
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(5px); /* Un toque extra de elegancia */
+    padding: 20px 15px;
+    color: var(--blanco-texto);
+    border-top: 1px solid rgba(87, 199, 133, 0.1);
+    border-bottom: 1px solid rgba(87, 199, 133, 0.1);
+}
+
+/* Bordes redondeados para las filas */
+.tabla-pro td:first-child { border-left: 1px solid rgba(87, 199, 133, 0.1); border-radius: 10px 0 0 10px; }
+.tabla-pro td:last-child { border-right: 1px solid rgba(87, 199, 133, 0.1); border-radius: 0 10px 10px 0; }
+
+/* 🟢 TEXTOS Y COLORES */
+.txt-blanco { color: #ffffff; }
+.txt-verde { color: var(--verde-principal); font-weight: 800; }
+.txt-gris { color: rgba(255, 255, 255, 0.5); font-size: 0.9rem; }
+
+/* 🟢 BADGES DE ESTADO */
+.badge-estado {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+.badge-estado.pendiente {
+    background: var(--amarillo-goat);
+    color: #000;
+    box-shadow: 0 0 10px rgba(237, 221, 83, 0.3);
+}
+
+.badge-estado.enviado {
+    background: #3498db;
+    color: #fff;
+    box-shadow: 0 0 10px rgba(52, 152, 219, 0.3);
+}
+
+.badge-estado.entregado {
+    background: var(--verde-principal);
+    color: #000;
+    box-shadow: 0 0 10px rgba(87, 199, 133, 0.3);
+}
+
+/* 🟢 CARRITO VACÍO */
+.carrito-vacio {
+    text-align: center;
+    padding: 50px;
+    /* 🔴 CAMBIO: Fondo ultra sutil para que no tape el espacio */
+    background: rgba(255, 255, 255, 0.01); 
+    border-radius: 15px;
+    border: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.carrito-vacio p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* 🟢 BOTÓN ELIMINAR PRO */
+.boton-eliminar-pro {
+    background: transparent;
+    border: 1px solid #ff4d4d;
+    color: #ff4d4d;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.boton-eliminar-pro:hover {
+    background: #ff4d4d;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(255, 77, 77, 0.4);
+    transform: translateY(-2px);
+}

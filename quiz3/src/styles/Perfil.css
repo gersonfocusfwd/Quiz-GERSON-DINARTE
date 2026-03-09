@@ -1,0 +1,84 @@
+/* 🟢 CONTENEDOR DE PERFIL - AHORA TRANSPARENTE */
+.perfil-page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    /* 🔴 CAMBIO: Quitamos el linear-gradient sólido para ver el espacio */
+    background: transparent; 
+    display: flex;
+    flex-direction: column;
+}
+
+.perfil-main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+}
+
+/* 🟢 TARJETA DE PERFIL - EFECTO CRISTAL */
+.perfil-card {
+    /* 🔴 CAMBIO: Ajustamos la opacidad para que sea glassmorphism puro */
+    background: rgba(1, 9, 13, 0.85); 
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 3rem;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+.avatar-placeholder {
+    width: 100px;
+    height: 100px;
+    background: #57c785;
+    color: #01090d;
+    font-size: 3rem;
+    font-weight: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin: 0 auto 2rem;
+    border: 5px solid #eddd53;
+}
+
+.titulo-perfil {
+    color: white;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.contenedor-inputs-perfil {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: left;
+}
+
+.label-pro {
+    color: #57c785;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    margin-bottom: -0.5rem;
+}
+
+.boton-actualizar {
+    margin-top: 1.5rem;
+    background: #eddd53;
+    color: #01090d;
+    border: none;
+    padding: 1rem;
+    border-radius: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-actualizar:hover {
+    background: white;
+    transform: translateY(-3px);
+}

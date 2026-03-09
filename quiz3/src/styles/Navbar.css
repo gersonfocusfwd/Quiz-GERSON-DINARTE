@@ -1,0 +1,133 @@
+/* 🟢 NAVBAR PRINCIPAL - ESTILO GLASSMORPHISM */
+.navbar-principal {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(1, 9, 13, 0.8); /* Fondo oscuro traslúcido */
+    backdrop-filter: blur(12px); /* Efecto de vidrio */
+    border-bottom: 2px solid rgba(87, 199, 133, 0.3); /* Línea verde sutil */
+    padding: 1rem 0;
+}
+
+.navbar-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+/* 🟢 LOGO CON GLOW */
+.navbar-logo a {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+.logo-accent {
+    color: var(--verde-principal);
+    text-shadow: 0 0 10px rgba(87, 199, 133, 0.6);
+}
+
+/* 🟢 LINKS DE NAVEGACIÓN */
+.navbar-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--verde-principal);
+    background: rgba(87, 199, 133, 0.1);
+}
+
+/* 🟢 SECCIÓN DEL CARRITO (RESALTADO) */
+.nav-link-carrito {
+    color: var(--amarillo-brillante);
+    text-decoration: none;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(237, 221, 83, 0.1);
+    padding: 8px 15px;
+    border-radius: 50px;
+    border: 1px solid var(--amarillo-brillante);
+    transition: 0.3s;
+}
+
+.nav-link-carrito:hover {
+    background: var(--amarillo-brillante);
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(237, 221, 83, 0.4);
+}
+
+/* 🟢 CONTENEDOR DE USUARIO LOGUEADO */
+.seccion-usuario {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-link-perfil {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 8px 15px;
+    border-radius: 12px;
+}
+
+.usuario-tag {
+    color: var(--verde-principal);
+    font-weight: 900;
+}
+
+/* 🟢 BOTONES DE ACCIÓN */
+.nav-link-login {
+    background: var(--verde-principal);
+    color: #01090d;
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 900;
+    transition: 0.3s;
+}
+
+.nav-link-login:hover {
+    background: #fff;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.boton-logout {
+    background: transparent;
+    border: 1px solid #ff4d4d;
+    color: #ff4d4d;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-logout:hover {
+    background: #ff4d4d;
+    color: #fff;
+}

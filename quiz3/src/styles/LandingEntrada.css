@@ -1,0 +1,141 @@
+/* 🟢 estilos_landing_impacto */
+.landing-principal {
+    height: 100vh;
+    width: 100%;
+    background: transparent; /* IMPORTANTE: Transparente para ver la galaxia */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    text-align: center;
+}
+
+/* 🟢 efecto_luces_estadio */
+.overlay-luces {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 10% 20%, rgba(87, 199, 133, 0.05), transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(237, 221, 83, 0.03), transparent 40%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.contenido-bienvenida {
+    z-index: 10;
+    max-width: 900px;
+    padding: 2rem;
+    animation: fadeIn 1.2s ease-out;
+}
+
+.badge-temporada {
+    background: rgba(87, 199, 133, 0.1);
+    color: #57c785;
+    padding: 8px 20px;
+    border-radius: 50px;
+    display: inline-block;
+    font-weight: 800;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 1px solid rgba(87, 199, 133, 0.3);
+    margin-bottom: 2rem;
+}
+
+.titulo-entrada {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    letter-spacing: -2px;
+}
+
+.texto-neon {
+    color: #57c785;
+    text-shadow: 0 0 20px rgba(87, 199, 133, 0.4);
+}
+
+.subtitulo-entrada {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.6);
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    line-height: 1.6;
+}
+
+.acciones-entrada {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 4rem;
+}
+
+.btn-entrada-pro {
+    background: #57c785;
+    color: #01090d;
+    border: none;
+    padding: 1.2rem 3rem;
+    border-radius: 15px;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.btn-entrada-pro:hover {
+    background: #eddd53;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(237, 221, 83, 0.3);
+}
+
+.btn-entrada-outline {
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 1.2rem 3rem;
+    border-radius: 15px;
+    font-weight: 700;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-entrada-outline:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #fff;
+}
+
+.stats-rapidas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.stat-num {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #fff;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #57c785;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.stat-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

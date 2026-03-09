@@ -1,0 +1,19 @@
+.capa-galactica-fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+    /* Efecto de profundidad tipo vacío de Zombies */
+    background: radial-gradient(circle at center, #000000 0%, #000000 100%);
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    /* El form ya no se usa, usamos eventos directos si ocuparas clicks */
+    pointer-events: none;
+}

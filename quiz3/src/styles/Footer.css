@@ -1,0 +1,42 @@
+.footer {
+    background: #01090d; /* Negro sólido */
+    border-top: 1px solid rgba(87, 199, 133, 0.3); /* Línea verde sutil */
+    padding: 4rem 0 2rem;
+    color: #ffffff;
+    width: 100%;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 7rem;
+    padding: 0 2rem;
+}
+
+.footer-section h3, .footer-section h4 {
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+.footer-section p, .footer-section ul li a {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #57c785; /* Tu verde primario */
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.4);
+}
+

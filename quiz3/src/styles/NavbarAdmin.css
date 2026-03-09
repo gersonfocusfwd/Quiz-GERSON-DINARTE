@@ -1,0 +1,10 @@
+/* 🟢 Variante para el modo Admin */
+.navbar-principal.admin-mode {
+    border-bottom: 2px solid #ff4d4d; /* Rojo para indicar que es zona restringida */
+    background: rgba(1, 9, 13, 0.98);
+}
+
+.navbar-principal.admin-mode .logo-accent {
+    color: #ff4d4d; /* Cambiamos el verde por rojo en el logo de admin */
+    text-shadow: 0 0 10px rgba(255, 77, 77, 0.5);
+}

@@ -1,0 +1,169 @@
+/* --- ESTILOS EXISTENTES Y RESETS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* 🔴 CAMBIO: Eliminamos el fondo sólido para que el Canvas del fondo sea el que mande */
+    background: transparent; 
+}
+
+/* 🟢 Aquí ajustamos tu gradiente para que sea translúcido */
+.home-container {
+    min-height: 100vh;
+    /* 🔴 CAMBIO: Cambiamos los colores finales del gradiente a transparentes */
+    background: radial-gradient(circle at top left, rgba(87, 199, 133, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at bottom right, rgba(237, 221, 83, 0.1) 0%, transparent 40%),
+                transparent; /* Antes era #01090d */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1; /* Asegura que el contenido esté un nivel arriba del fondo 3D */
+}
+
+/* --- SECCIÓN HERO SIMPLIFICADA --- */
+.hero-section {
+    text-align: center;
+    padding: 10rem 2rem 6rem;
+    max-width: 900px;
+}
+
+.gradient-text {
+    font-size: 4.5rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #ffffff 0%, #57c785 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    margin-bottom: 1.5rem;
+    letter-spacing: -2px;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.hero-actionsActions {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.hero-centered {
+    justify-content: center;
+}
+
+/* Estilos de botones */
+.btn-primary, .btn-secondary {
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #57c785;
+    color: #01090d;
+}
+
+.btn-primary:hover {
+    background-color: #eddd53;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(87, 199, 133, 0.3);
+}
+
+.btn-secondary {
+    background-color: rgba(255, 255, 255, 0.05); /* 🟢 Le damos un toque de transparencia */
+    backdrop-filter: blur(5px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: #ffffff;
+}
+
+/* --- 🟢 SECCIÓN: DESTACADOS --- */
+.destacados-section {
+    width: 100%;
+    max-width: 1200px;
+    padding: 2rem 2rem 8rem;
+}
+
+.destacados-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+}
+
+.destacado-card {
+    background: rgba(255, 255, 255, 0.03); 
+    backdrop-filter: blur(12px); /* 🟢 Bajamos un poco el blur para ver mejor el fondo */
+    border: 1px solid rgba(255, 255, 255, 0.08); 
+    border-radius: 24px;
+    padding: 3rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    transition: all 0.4s ease;
+    cursor: default;
+}
+
+.destacado-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: rgba(87, 199, 133, 0.4); 
+    background: rgba(87, 199, 133, 0.05);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.destacado-icon-wrap {
+    background: rgba(87, 199, 133, 0.1); 
+    padding: 1rem;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.destacado-icon {
+    font-size: 2.5rem;
+}
+
+.destacado-content {
+    flex: 1;
+}
+
+.destacado-content h3 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.destacado-content p {
+    color: rgba(255, 255, 255, 0.5); 
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.destacado-link {
+    color: #eddd53; 
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.destacado-link:hover {
+    color: #ffffff;
+}

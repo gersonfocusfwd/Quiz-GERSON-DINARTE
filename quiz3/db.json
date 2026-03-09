@@ -1,0 +1,97 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "Admin GOAT",
+      "correo": "focus@gmail.com",
+      "clave": "123456",
+      "rol": "admin"
+    },
+    {
+      "id": "ce2d",
+      "nombre": "keysha",
+      "correo": "key@gmail.com",
+      "clave": "123456789",
+      "rol": "cliente"
+    },
+    {
+      "id": "89b2",
+      "nombre": "stiven ",
+      "correo": "stiven@gmail.com",
+      "clave": "123456789",
+      "rol": "cliente"
+    }
+  ],
+  "clips": [
+    {
+      "id": "1",
+      "titulo": "Curry",
+      "tiktokId": "7610045089380830481",
+      "imagen": "https://i.pinimg.com/236x/d5/2a/9d/d52a9d1af3778d3e5c53c6bdb9e409e5.jpg"
+    },
+    {
+      "id": "2",
+      "titulo": "Anthony Edwards",
+      "tiktokId": "7503526321058876703",
+      "imagen": "https://admin.sportshackster.com/WallPaperMedia/PlayerWallPaperImage/ant-24_63852156204396.3.jpg"
+    },
+    {
+      "id": "140e",
+      "titulo": "Kyrie Irving",
+      "tiktokId": "7483619231913872662",
+      "imagen": "https://i.pinimg.com/736x/ca/f2/b7/caf2b784980d3ed1e681f370338f9bc5.jpg"
+    },
+    {
+      "id": "5fec",
+      "titulo": "James Herden",
+      "tiktokId": "7608660026135301389",
+      "imagen": "https://pbs.twimg.com/media/EbCgT-_XkAA59kn.jpg"
+    }
+  ],
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "KD 17",
+      "precio": 95000,
+      "categoria": "Equipamiento",
+      "imagen": "https://essential.vtexassets.com/arquivos/ids/1702722-800-auto?v=638918256136570000&width=800&height=auto&aspect=true",
+      "descripcion": "Zapatillas Nike KD17 EASY MONEY ALL-STAR HOMBRE"
+    },
+    {
+      "id": "2",
+      "nombre": "Nike Giannis Immortality 4",
+      "precio": 48,
+      "categoria": "Ropa",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHK3pfcOu79i8ziwx1-STrdGva7IlRvDic-Q&s",
+      "descripcion": "Giannis Antetokounmpo Giannis Immortality 4Basketball Shoes"
+    },
+    {
+      "id": "3",
+      "nombre": "Tatum 2",
+      "precio": 85000,
+      "categoria": "Calzado",
+      "imagen": "https://sneakerbardetroit.com/wp-content/uploads/2024/03/Jordan-Tatum-2-Vortex-FJ6457-300-4-1068x762.jpg",
+      "descripcion": "Diseñadas para el juego explosivo de Jayson Tatum."
+    },
+    {
+      "id": "2eb4",
+      "nombre": "AR1",
+      "precio": 63000,
+      "imagen": "https://antosports.com/cdn/shop/files/1026B3E3-83F7-40BC-A26A-CF76F783EECD.jpg?v=1706153538&width=533",
+      "descripcion": "(Women & Men）Austin Reaves x Rigorer AR1 - Valentine‘s Day",
+      "categoria": "Equipamiento"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "7959",
+      "cliente": "Admin GOAT",
+      "producto": "Tatum 2",
+      "cantidad": 3,
+      "precio": 255000,
+      "fecha": "9/3/2026",
+      "estado": "Entregado"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
